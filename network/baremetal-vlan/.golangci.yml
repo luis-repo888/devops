@@ -1,0 +1,6 @@
+version: "2"
+linters:
+  exclusions:
+    # 写终端的 fmt.Fprint* 失败时没有可补救的办法，不逐个检查返回值
+    presets:
+      - std-error-handling
