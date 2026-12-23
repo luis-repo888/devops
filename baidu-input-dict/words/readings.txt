@@ -1,0 +1,5 @@
+# 术语读音修正：自动读音出错的多音字写在这里，每行「词 pin|yin」。
+命令行参数 ming|ling|hang|can|shu
+重构 chong|gou
+重置显卡 chong|zhi|xian|ka
+重装系统 chong|zhuang|xi|tong

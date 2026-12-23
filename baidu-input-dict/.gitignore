@@ -1,0 +1,7 @@
+# 旧词库备份，含完整的个人输入记录，不能提交。
+backup/
+__pycache__/
+.ruff_cache/
+
+# 人名表，只留在本机。
+words/excluded-names.txt

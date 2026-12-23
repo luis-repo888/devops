@@ -1,0 +1,11 @@
+# 英文术语。导入文件会统一转成小写；不要写含数字的词，百度不收。
+GPU CPU NVIDIA CUDA NVLink NVSwitch NCCL RDMA RoCE InfiniBand OFED DOCA PCIe NUMA ECC Xid HGX SXM BlueField ConnectX Spectrum Quantum UFM Mellanox
+BMC IPMI Redfish BIOS VBIOS UEFI PXE TPM NVMe RAID SSD
+SSH sshd auditd iptables nftables Wazuh VLAN VXLAN BGP EVPN ECMP LACP MLAG LLDP MTU PFC ECN DSCP QoS DHCP DNS NTP ACL VRF Cumulus NVUE
+Lustre EXAScaler DDN NFS Ceph MDS MDT OSS OST DRBD Pacemaker Corosync
+Ubuntu Debian CentOS Rocky RHEL Linux Windows macOS systemd journalctl systemctl cron rsync tmux
+Kubernetes Docker containerd Ansible Terraform OpenStack Ironic Kolla Bifrost Slurm Prometheus Grafana Exporter Nginx HAProxy Keepalived
+Python Golang Rust Bash Shell shellcheck shfmt ruff GitHub GitLab README Dockerfile Makefile YAML JSON TOML Markdown
+PyTorch Megatron DeepSpeed vLLM SGLang TensorRT LoRA Transformer Token
+Claude Codex DeepSeek Cursor OpenAI Skill Agent Prompt Workflow
+CLIENT SERVER Review Commit Merge Rebase Branch Push Debug
